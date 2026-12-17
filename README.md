@@ -1,9 +1,15 @@
-# 로욜라도서관 분류기호 부여 업무 자동화 — LibCowork 데모
+<p align="center"><a href="https://lilmosy.github.io/lib-cowork-demo/library_system.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-libcowork-dark.svg"><img src="assets/card-libcowork-light.svg" width="640" alt="두 서가의 점수 차이가 기준보다 작아, 두 후보와 근거를 사서에게 넘긴다"></picture></a></p>
 
-사서가 신착 도서의 청구기호(852 ▼h)를 정하는 업무를 AI가 돕는 **사서-AI 협업 시스템 LibCowork**의 웹 데모입니다.
-설치 없이 브라우저에서 실제 편목 화면과 같은 흐름을 볼 수 있습니다.
+<h1 align="center">로욜라도서관 분류기호 부여 업무 자동화</h1>
 
-**[데모 열기](https://lilmosy.github.io/lib-cowork-demo/library_system.html)**
+<p align="center"><b>LibCowork</b> · 사서-AI 협업 청구기호 부여 시스템 데모<br>
+<em>확실한 책은 답 하나로, 판단이 갈리는 책은 두 후보와 근거를 사서에게</em></p>
+
+<p align="center">
+  <a href="https://lilmosy.github.io/lib-cowork-demo/library_system.html"><img src="assets/btn-demo.svg" height="30" alt="데모 열기"></a>&nbsp;
+  <a href="https://github.com/HAICoLab/sogang_renAIssance"><img src="assets/btn-official.svg" height="30" alt="공식 저장소"></a>&nbsp;
+  <a href="https://github.com/lilmosy/lib-cowork"><img src="assets/btn-agent.svg" height="30" alt="에이전트 코드"></a>
+</p>
 
 | 항목 | 내용 |
 | --- | --- |
