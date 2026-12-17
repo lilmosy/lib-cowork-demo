@@ -6,10 +6,10 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-libcowork-dark.svg">
-    <img src="assets/card-libcowork-light.svg" width="600" alt="두 서가의 점수 차이가 기준보다 작아, 두 후보와 근거를 사서에게 넘긴다">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-libcowork-v2-dark.svg">
+    <img src="assets/card-libcowork-v2-light.svg" width="600" alt="신착 도서의 두 후보 서가 점수가 붙어 있어 사서에게 넘기고, 사서가 정한 청구기호로 서가에 꽂힌다">
   </picture>
-  <br><sub>두 서가의 점수 차이가 기준보다 작으면, 두 후보와 근거를 사서에게 넘깁니다.</sub>
+  <br><sub>신착 도서의 두 후보 서가 점수 차이가 기준보다 작으면 두 후보와 근거를 사서에게 넘기고, 사서가 정한 청구기호로 서가에 꽂힙니다.</sub>
 </p>
 
 ## 개요
